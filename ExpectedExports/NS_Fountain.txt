@@ -1,0 +1,577 @@
+Begin Object Class=/Script/Niagara.NiagaraSystem Name="NS_Fountain"
+   Begin Object Class=/Script/Niagara.NiagaraEmitter Name="Fountain"
+      Begin Object Class=/Script/NiagaraEditor.NiagaraScriptSource Name="NiagaraScriptSource_0"
+         Begin Object Class=/Script/NiagaraEditor.NiagaraGraph Name="NiagaraGraph_0"
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeInput Name="NiagaraNodeInput_0"
+               Begin Object Class=/Script/Niagara.NiagaraDataInterfaceCurve Name="Scale Alpha.FloatCurve"
+               End Object
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_1"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_10"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_14"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_15"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_16"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_3"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_4"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_5"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_6"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_7"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_8"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_9"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeInput Name="NiagaraNodeInput_2"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeInput Name="NiagaraNodeInput_3"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeInput Name="NiagaraNodeInput_4"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeInput Name="NiagaraNodeInput_5"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeOutput Name="NiagaraNodeOutput_2"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeOutput Name="NiagaraNodeOutput_3"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeOutput Name="NiagaraNodeOutput_4"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeOutput Name="NiagaraNodeOutput_5"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_1"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_2"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_3"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_4"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_5"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_6"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_7"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapSet Name="NiagaraNodeParameterMapSet_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapSet Name="NiagaraNodeParameterMapSet_1"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapSet Name="NiagaraNodeParameterMapSet_2"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapSet Name="NiagaraNodeParameterMapSet_3"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapSet Name="NiagaraNodeParameterMapSet_8"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapSet Name="NiagaraNodeParameterMapSet_9"
+            End Object
+         End Object
+      End Object
+      Begin Object Class=/Script/Niagara.NiagaraScript Name="GPUComputeScript"
+         Begin Object Class=/Script/Niagara.NiagaraDataInterfaceCurve Name="NiagaraDataInterfaceCurve_15"
+         End Object
+      End Object
+      Begin Object Class=/Script/Niagara.NiagaraScript Name="SpawnScript"
+         Begin Object Class=/Script/Niagara.NiagaraDataInterfaceCurve Name="NiagaraDataInterfaceCurve_15"
+         End Object
+      End Object
+      Begin Object Class=/Script/Niagara.NiagaraScript Name="UpdateScript"
+         Begin Object Class=/Script/Niagara.NiagaraDataInterfaceCurve Name="NiagaraDataInterfaceCurve_15"
+         End Object
+      End Object
+      Begin Object Class=/Script/NiagaraEditor.NiagaraEditorParametersAdapter Name="NiagaraEditorParametersAdapter_0"
+      End Object
+      Begin Object Class=/Script/Niagara.NiagaraScratchPadContainer Name="NiagaraScratchPadContainer_0"
+      End Object
+      Begin Object Class=/Script/Niagara.NiagaraScratchPadContainer Name="NiagaraScratchPadContainer_1"
+      End Object
+      Begin Object Class=/Script/Niagara.NiagaraScript Name="EmitterSpawnScript"
+      End Object
+      Begin Object Class=/Script/Niagara.NiagaraScript Name="EmitterUpdateScript"
+      End Object
+      Begin Object Class=/Script/Niagara.NiagaraSpriteRendererProperties Name="NiagaraSpriteRendererProperties_0"
+      End Object
+   End Object
+   Begin Object Class=/Script/Niagara.NiagaraScript Name="SP_ActorPulseForce"
+      Begin Object Class=/Script/NiagaraEditor.NiagaraScriptSource Name="NiagaraScriptSource_0"
+         Begin Object Class=/Script/NiagaraEditor.NiagaraGraph Name="NiagaraGraph_0"
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeCustomHlsl Name="NiagaraNodeCustomHlsl_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeInput Name="NiagaraNodeInput_169"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeOutput Name="NiagaraNodeOutput_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapGet Name="NiagaraNodeParameterMapGet_6"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeParameterMapSet Name="NiagaraNodeParameterMapSet_6"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_1"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_10"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_11"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_17"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_2"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_3"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_4"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_5"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_6"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_7"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_8"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraScriptVariable Name="NiagaraScriptVariable_9"
+            End Object
+         End Object
+      End Object
+   End Object
+   Begin Object Class=/Script/Niagara.NiagaraScript Name="SystemSpawnScript"
+      Begin Object Class=/Script/NiagaraEditor.NiagaraScriptSource Name="SystemScriptSource"
+         Begin Object Class=/Script/NiagaraEditor.NiagaraGraph Name="SystemScriptGraph"
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeEmitter Name="NiagaraNodeEmitter_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeEmitter Name="NiagaraNodeEmitter_1"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeFunctionCall Name="NiagaraNodeFunctionCall_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeInput Name="NiagaraNodeInput_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeInput Name="NiagaraNodeInput_1"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeOutput Name="NiagaraNodeOutput_0"
+            End Object
+            Begin Object Class=/Script/NiagaraEditor.NiagaraNodeOutput Name="NiagaraNodeOutput_1"
+            End Object
+         End Object
+      End Object
+   End Object
+   Begin Object Class=/Script/NiagaraEditor.NiagaraEditorParametersAdapter Name="NiagaraEditorParametersAdapter_0"
+   End Object
+   Begin Object Class=/Script/Niagara.NiagaraScript Name="SystemUpdateScript"
+   End Object
+   Begin Object Name="Fountain"
+      Begin Object Name="NiagaraScriptSource_0"
+         Begin Object Name="NiagaraGraph_0"
+            Begin Object Name="NiagaraNodeInput_0"
+               Begin Object Name="Scale Alpha.FloatCurve"
+                  Curve=(Keys=((InterpMode=RCIM_Cubic,Time=-0.004598,Value=1.011319),(InterpMode=RCIM_Cubic,Time=1.001149,Value=0.001956)))
+                  LUTMinTime=-0.004598
+                  LUTMaxTime=1.001149
+                  LUTInvTimeRange=0.994286
+                  LUTNumSamplesMinusOne=53.000000
+               End Object
+               Input=(Name="Scale Alpha.FloatCurve",TypeDefHandle=(RegisteredTypeIndex=57))
+               CallSortPriority=2
+               DataInterface="/Script/Niagara.NiagaraDataInterfaceCurve'Scale Alpha.FloatCurve'"
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_0"
+               FunctionScript="/Script/Niagara.NiagaraScript'NS_Fountain:SP_ActorPulseForce'"
+               FunctionDisplayName="SP_ActorPulseForce"
+               BoundPinNames=((6F217D5545FC17F60C7C04B005DB6FA5, "SP_ActorPulseForce.PulseCenter"),(468DBE574FB944C8A7A7619B3433458D, "SP_ActorPulseForce.PulseRadius"),(C26A22EB4C53E23146D328A35A2A595F, "SP_ActorPulseForce.PulseStrength"),(3206506C4F4A1EEAC48DEFA56C16D434, "SP_ActorPulseForce.PulsePeriod"),(D7356389400768F79D81E7B4CA43143A, "SP_ActorPulseForce.PulseAttractFraction"),(8AAA61EF416CB78660B020BC7420C3D1, "SP_ActorPulseForce.PulseFalloffPower"),(87A875194CFF13B8F3505FB97382EEDE, "SP_ActorPulseForce.PulsePhaseOffset"),(F1BEA2D24C817C4B1C5BF49474B9B9CA, "SP_ActorPulseForce.PulseEnabled"))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_1"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Emitter/SpawnRate.SpawnRate'"
+               FunctionDisplayName="SpawnRate"
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_10"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/DynamicInputs/UniformRange/V2/RandomRangeFloat.RandomRangeFloat'"
+               FunctionDisplayName="RandomRangeFloat"
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_14"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Update/Forces/Drag.Drag'"
+               SelectedScriptVersion=BF2366D140C8DB01D13487A0592564EE
+               PreviousScriptVersion=3EF414394BE86DF7248FD08FBE3F0BE3
+               FunctionDisplayName="Drag"
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_15"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/DynamicInputs/ValueFromCurve/FloatFromCurve.FloatFromCurve'"
+               FunctionDisplayName="FloatFromCurve"
+               BoundPinNames=((727C9CF149975F7F25CD7FA8ACDEF508, "FloatFromCurve.FloatCurve"))
+               AdvancedPinDisplay=Hidden
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_16"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Update/Lifetime/ParticleState.ParticleState'"
+               SelectedScriptVersion=7BA22A224DD8800EC4F2F2B07A78E5D8
+               PreviousScriptVersion=5257D106491301709E7D6B9213DEE327
+               FunctionDisplayName="ParticleState"
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_3"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Update/Forces/GravityForce.GravityForce'"
+               FunctionDisplayName="GravityForce"
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_4"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Update/Color/ScaleColor.ScaleColor'"
+               SelectedScriptVersion=D09664B845FC310262B53890FC68F7E8
+               FunctionDisplayName="ScaleColor"
+               BoundPinNames=((1FEB8BD74057808F8C1D638867B32820, "ScaleColor.Scale Alpha"))
+               AdvancedPinDisplay=Hidden
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_5"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Spawn/Initialization/V2/InitializeParticle.InitializeParticle'"
+               FunctionDisplayName="InitializeParticle"
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_6"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Emitter/EmitterState.EmitterState'"
+               SelectedScriptVersion=CEC7D3454F48E874B57E76B5DDB298F9
+               FunctionDisplayName="EmitterState"
+               AdvancedPinDisplay=Hidden
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_7"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Spawn/Location/V2/ShapeLocation.ShapeLocation'"
+               SelectedScriptVersion=0040A4B841E5CEFBA015C5A07275C2DA
+               PreviousScriptVersion=BD981BF14AE66434098998A50F635717
+               FunctionDisplayName="ShapeLocation"
+               AdvancedPinDisplay=Hidden
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_8"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Solvers/SolveForcesAndVelocity.SolveForcesAndVelocity'"
+               SelectedScriptVersion=8EF4C26B47CEBD77E13A6C922A3D9E13
+               FunctionDisplayName="SolveForcesAndVelocity"
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_9"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/Spawn/Velocity/AddVelocity.AddVelocity'"
+               SelectedScriptVersion=D0E837B24204A3D3DB4348BB499FD849
+               FunctionDisplayName="AddVelocity"
+               BoundPinNames=((26F0F33D492F2731C90B59B7FB5A82DF, "Emitter.Velocity Mode"),(70E908FD4BE006573C98D29BE5C0BA27, "AddVelocity.Velocity Speed"),(2908911C46E8F70B5368DEBD71C83063, "AddVelocity.UseVelDistribution"),(34E7CEB641DA617D09D0FB99CA47E876, "AddVelocity.UseConeFalloff"))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeInput_2"
+               Input=(VarData=(0),Name="InputMap",TypeDefHandle=(RegisteredTypeIndex=95))
+            End Object
+            Begin Object Name="NiagaraNodeInput_3"
+               Input=(VarData=(0),Name="InputMap",TypeDefHandle=(RegisteredTypeIndex=95))
+            End Object
+            Begin Object Name="NiagaraNodeInput_4"
+               Input=(Name="InputMap",TypeDefHandle=(RegisteredTypeIndex=95))
+            End Object
+            Begin Object Name="NiagaraNodeInput_5"
+               Input=(Name="InputMap",TypeDefHandle=(RegisteredTypeIndex=95))
+            End Object
+            Begin Object Name="NiagaraNodeOutput_2"
+               Outputs(0)=(Name="Out",TypeDefHandle=(RegisteredTypeIndex=95))
+               ScriptType=EmitterSpawnScript
+            End Object
+            Begin Object Name="NiagaraNodeOutput_3"
+               Outputs(0)=(Name="Out",TypeDefHandle=(RegisteredTypeIndex=95))
+               ScriptType=EmitterUpdateScript
+            End Object
+            Begin Object Name="NiagaraNodeOutput_4"
+               Outputs(0)=(VarData=(0),Name="Out",TypeDefHandle=(RegisteredTypeIndex=95))
+               ScriptType=ParticleSpawnScript
+            End Object
+            Begin Object Name="NiagaraNodeOutput_5"
+               Outputs(0)=(Name="Out",TypeDefHandle=(RegisteredTypeIndex=95))
+               ScriptType=ParticleUpdateScript
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_0"
+               PinOutputToPinDefaultPersistentId=((19841FA645709888944B0FA8E8076289, 2EA10B234BBC243D4A34E5B2A83953C4))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_1"
+               PinOutputToPinDefaultPersistentId=((5540463E4DFC53D5C24501B532F7BB23, D709909443CC845538263BBC06056D63))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_2"
+               PinOutputToPinDefaultPersistentId=((4F352185450B1B387A2508AFE860EEE9, 75BEE29142517F606677F3935EFD061E))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_3"
+               PinOutputToPinDefaultPersistentId=((2B1F743B452FBFD5E187E88643D1278B, 3568691B465B6DF3EE1AC2A0A79A3B61))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_4"
+               PinOutputToPinDefaultPersistentId=((4FE23A224684CF6E13787F9782D8B8FC, 51C64AE74A0A27DBCB026C8D702EABDD))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_5"
+               PinOutputToPinDefaultPersistentId=((F76DD08F400FC2CADD062BAAB9211C93, 96E79E904C3C7A2046BD5C963663F0A6))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_6"
+               PinOutputToPinDefaultPersistentId=((34F1DC8B4690F15EED71BB929DF26E41, 6B77699845315C7358EC719F38AA2A56))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_7"
+               PinOutputToPinDefaultPersistentId=((7C407A634EBA527EA765E492FDA4FF8A, E156AF1E48066EBF38017EBD980ADE52))
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapSet_0"
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapSet_1"
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapSet_2"
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapSet_3"
+               bUserSetEnabledState=True
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapSet_8"
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapSet_9"
+            End Object
+            ForceRebuildId=9FBA52BF43BE13F1CD8A6C8AE054A0E8
+            LastBuiltTraversalDataChangeId=25A6BF414140EF88929F918B0556C4E6
+            LastBuiltScriptVersionId=87C7FB060084C92C80E1A4AB309BA6EA
+            CachedUsageInfo(0)=(BaseId=56192723491771D4547F4F96FDD8581E,UsageType=EmitterSpawnScript,CompileHash=(DataHash=(205,118,243,224,112,4,151,223,20,44,69,254,209,158,235,240,106,164,11,252)),CompileHashFromGraph=(DataHash=(241,41,72,38,205,100,230,131,169,47,176,5,171,21,245,222,113,122,85,236)),ReferenceHashFromGraph=(DataHash=(218,57,163,238,94,107,75,13,50,85,191,239,149,96,24,144,175,216,7,9)),Traversal=("/Script/NiagaraEditor.NiagaraNodeInput'NiagaraNodeInput_2'","/Script/NiagaraEditor.NiagaraNodeOutput'NiagaraNodeOutput_2'"))
+            CachedUsageInfo(1)=(BaseId=C4A2C5D5465330B72A1198AA94D597CF,UsageType=EmitterUpdateScript,CompileHash=(DataHash=(134,23,119,165,92,249,206,174,83,152,248,190,244,201,170,159,14,71,140,243)),CompileHashFromGraph=(DataHash=(65,42,115,6,216,140,60,70,130,183,203,13,186,193,61,155,218,137,57,131)),ReferenceHashFromGraph=(DataHash=(41,196,206,246,156,215,125,226,59,241,224,232,66,240,147,91,227,122,205,114)),Traversal=("/Script/NiagaraEditor.NiagaraNodeInput'NiagaraNodeInput_3'","/Script/NiagaraEditor.NiagaraNodeFunctionCall'NiagaraNodeFunctionCall_6'","/Script/NiagaraEditor.NiagaraNodeParameterMapSet'NiagaraNodeParameterMapSet_0'","/Script/NiagaraEditor.NiagaraNodeFunctionCall'NiagaraNodeFunctionCall_1'","/Script/NiagaraEditor.NiagaraNodeOutput'NiagaraNodeOutput_3'"))
+            CachedUsageInfo(2)=(BaseId=2E4F0FA14785A183EEC77EB4D29F87E0,UsageType=ParticleSpawnScript,CompileHash=(DataHash=(49,111,47,81,209,85,133,38,237,27,222,150,200,55,16,14,108,7,11,160)),CompileHashFromGraph=(DataHash=(183,84,93,157,32,224,87,241,56,232,232,63,122,210,36,150,35,37,48,39)),ReferenceHashFromGraph=(DataHash=(229,66,213,168,175,195,4,188,40,250,74,248,44,176,217,209,234,124,191,110)),Traversal=("/Script/NiagaraEditor.NiagaraNodeInput'NiagaraNodeInput_4'","/Script/NiagaraEditor.NiagaraNodeFunctionCall'NiagaraNodeFunctionCall_5'","/Script/NiagaraEditor.NiagaraNodeFunctionCall'NiagaraNodeFunctionCall_7'","/Script/NiagaraEditor.NiagaraNodeFunctionCall'NiagaraNodeFunctionCall_10'","/Script/NiagaraEditor.NiagaraNodeParameterMapSet'NiagaraNodeParameterMapSet_1'","/Script/NiagaraEditor.NiagaraNodeFunctionCall'NiagaraNodeFunctionCall_9'","/Script/NiagaraEditor.NiagaraNodeOutput'NiagaraNodeOutput_4'"))
+            CachedUsageInfo(4)=(BaseId=B039BE124CAF0AA0D361ADB2A8D68214,UsageType=ParticleGPUComputeScript,CompileHash=(DataHash=(49,111,47,81,209,85,133,38,237,27,222,150,200,55,16,14,108,7,11,160)),CompileHashFromGraph=(DataHash=(183,84,93,157,32,224,87,241,56,232,232,63,122,210,36,150,35,37,48,39)))
+            ParameterHierarchyRoot="ParameterHierarchyRoot"
+            bHasValidLastBuiltScriptVersionId=True
+            GraphGuid=D79A8093498F1F73DDBBFA81EF418805
+         End Object
+         NodeGraph="/Script/NiagaraEditor.NiagaraGraph'NiagaraGraph_0'"
+      End Object
+      Begin Object Name="GPUComputeScript"
+         Begin Object Name="NiagaraDataInterfaceCurve_15"
+            Curve=(Keys=((InterpMode=RCIM_Cubic,Time=-0.004598,Value=1.011319),(InterpMode=RCIM_Cubic,Time=1.001149,Value=0.001956)))
+            LUTMinTime=-0.004598
+            LUTMaxTime=1.001149
+            LUTInvTimeRange=0.994286
+            LUTNumSamplesMinusOne=53.000000
+         End Object
+         Usage=ParticleGPUComputeScript
+         ExposedVersion=05C8B30C46536112FDACE7B3834BF15E
+         VersionData(0)=(Version=(VersionGuid=05C8B30C46536112FDACE7B3834BF15E),LibraryVisibility=Library,Source="/Script/NiagaraEditor.NiagaraScriptSource'NS_Fountain:Fountain.NiagaraScriptSource_0'")
+      End Object
+      Begin Object Name="SpawnScript"
+         Begin Object Name="NiagaraDataInterfaceCurve_15"
+            Curve=(Keys=((InterpMode=RCIM_Cubic,Time=-0.004598,Value=1.011319),(InterpMode=RCIM_Cubic,Time=1.001149,Value=0.001956)))
+            LUTMinTime=-0.004598
+            LUTMaxTime=1.001149
+            LUTInvTimeRange=0.994286
+            LUTNumSamplesMinusOne=53.000000
+         End Object
+         Usage=ParticleSpawnScriptInterpolated
+         ExposedVersion=1C5F67C1417B1F1FA0C2D7BB7E87C88D
+      End Object
+      Begin Object Name="UpdateScript"
+         Begin Object Name="NiagaraDataInterfaceCurve_15"
+            Curve=(Keys=((InterpMode=RCIM_Cubic,Time=-0.004598,Value=1.011319),(InterpMode=RCIM_Cubic,Time=1.001149,Value=0.001956)))
+            LUTMinTime=-0.004598
+            LUTMaxTime=1.001149
+            LUTInvTimeRange=0.994286
+            LUTNumSamplesMinusOne=53.000000
+         End Object
+         Usage=ParticleUpdateScript
+         ExposedVersion=2A3E87BD4781ABBC8465839A171C8E7B
+         VersionData(0)=(Version=(VersionGuid=2A3E87BD4781ABBC8465839A171C8E7B),LibraryVisibility=Library,Source="/Script/NiagaraEditor.NiagaraScriptSource'NS_Fountain:Fountain.NiagaraScriptSource_0'")
+      End Object
+      Begin Object Name="NiagaraEditorParametersAdapter_0"
+      End Object
+      Begin Object Name="NiagaraScratchPadContainer_0"
+      End Object
+      Begin Object Name="NiagaraScratchPadContainer_1"
+      End Object
+      Begin Object Name="EmitterSpawnScript"
+         Usage=EmitterSpawnScript
+         ExposedVersion=E36B39344D0EE98BD28EC9BAA748CB9B
+         RapidIterationParameters=()
+      End Object
+      Begin Object Name="EmitterUpdateScript"
+         Usage=EmitterUpdateScript
+         ExposedVersion=3CFB03E54E22A339ECD45288A3733DAB
+      End Object
+      Begin Object Name="NiagaraSpriteRendererProperties_0"
+         Material="/Script/Engine.Material'/Niagara/DefaultAssets/DefaultSpriteMaterial.DefaultSpriteMaterial'"
+         bSubImageBlend=False
+         CustomSortingBinding=(RootName="NormalizedAge",ParamMapVariable=(Name="Particles.NormalizedAge"),DataSetName="NormalizedAge",CachedDisplayName="Particles.NormalizedAge")
+         RendererEnabledBinding=(bIsCachedParticleValue=True)
+         OuterEmitterVersion=85000F11F84DDD3660BC14A82461D7F2
+         MergeId=164710914613E478BE42D890335955D4
+      End Object
+      ExposedVersion=85000F11F84DDD3660BC14A82461D7F2
+      bIsInheritable=False
+      Category=NSLOCTEXT("", "30FAD2DE42CD64BDE3F5799617FF456D", "Engine Provided")
+      LibraryVisibility=Library
+   End Object
+   Begin Object Name="SP_ActorPulseForce"
+      Begin Object Name="NiagaraScriptSource_0"
+         Begin Object Name="NiagaraGraph_0"
+            Begin Object Name="NiagaraNodeCustomHlsl_0"
+               CustomHlsl="  float3 toCenter = PulseCenter - Position;\r\n  float distSq = dot(toCenter, toCenter);\r\n  float radius = max(PulseRadius, 0.001);\r\n  float radiusSq = radius * radius;\r\n\r\n  float inside = distSq <= radiusSq ? 1.0 : 0.0;\r\n  float dist = sqrt(max(distSq, 0.000001));\r\n  float3 dirToCenter = toCenter / dist;\r\n\r\n  float period = max(PulsePeriod, 0.001);\r\n  float phase = frac((Time + PulsePhaseOffset) / period);\r\n  float attractFraction = saturate(PulseAttractFraction);\r\n  float directionSign = phase < attractFraction ? 1.0 : -1.0;\r\n\r\n  float normalizedDistance = saturate(dist / radius);\r\n  float falloff = pow(1.0 - normalizedDistance, max(PulseFalloffPower, 0.001));\r\n  float enabled = PulseEnabled ? 1.0 : 0.0;\r\n\r\n  PulseMask = inside * falloff * enabled;\r\n  PulseDirectionSign = directionSign;\r\n\r\n  float3 pulseForce = dirToCenter * PulseStrength * directionSign * PulseMask;\r\n  Out_OutForce = PhysicsForce + pulseForce;"
+            End Object
+            Begin Object Name="NiagaraNodeInput_169"
+               Input=(VarData=(0),Name="InputMap",TypeDefHandle=(RegisteredTypeIndex=95))
+               CallSortPriority=1
+            End Object
+            Begin Object Name="NiagaraNodeOutput_0"
+               Outputs(0)=(VarData=(0),Name="OutputMap",TypeDefHandle=(RegisteredTypeIndex=95))
+               ScriptType=Module
+               ErrorType=4
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapGet_6"
+               PinOutputToPinDefaultPersistentId=((F28A59474B2B36AEB4D5098556679B68, F48327BC471BC9BFC5DB17B7CEECB64A),(D815E4C6452A34209F3F59B30668ED1C, 4AC5726C46DB507EC7B771AD58B93102),(CC9B3F71400BA189839DD98A0C4EB616, 0E2781B84D461DAAB9F2D9B3C72D5338),(B0BE52CD4E605E000868B2AB5B101278, E9FD127344667522CC693ABE30CF9518),(CB0D3DF84B91FDBA73521F85265C01E2, B85AC97E441990A3005E40A0694FE66C),(B135B7B54D77FA1E8FF2FE9E62B3CC37, D79C20F343447DD0BD4C5E8668395DB1),(210FC436438EF0B4D45B0AB39E353562, F5D39ADA42B1678DC597F7A6F0840C9E),(39B75B0D4FCCA0B80B7016A83D8E86AF, E4ABD69349CE925708A1CFADB0FFDF09),(494E94374C95AA1ABD2C69B054E59873, 065F20B64B495E7E806DA6915F929B3B),(3B4E1C404DC06F2FAF6A1DB9FFB4C483, 9398672F4F53B0D5B56478AF6441DD9C),(805F037149F68E23FF7F73BD7ACE2C49, 837E270C4822F3D3554052A77DD4B81F),(9BC032934DECB6856D4B7B989486B4E3, 04D33279424914406005DDBDD6D9C9A0))
+            End Object
+            Begin Object Name="NiagaraNodeParameterMapSet_6"
+            End Object
+            Begin Object Name="NiagaraScriptVariable_0"
+               DefaultMode=FailIfPreviouslyNotSet
+               Variable=(VarData=(0,0,0,0),Name="Engine.DeltaTime",TypeDefHandle=(RegisteredTypeIndex=99))
+               Metadata=(VariableGuid=2AE438414C8DF6EFF815BCABAAF07B8F)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_1"
+               DefaultMode=FailIfPreviouslyNotSet
+               Variable=(VarData=(0,0,0,0),Name="Engine.Time",TypeDefHandle=(RegisteredTypeIndex=99))
+               Metadata=(VariableGuid=39B6EFC3469D666DC31F8FB1EAB5ED9D)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_10"
+               Variable=(VarData=(0,0,0,0),Name="Module.PulseEnabled",TypeDefHandle=(RegisteredTypeIndex=102))
+               Metadata=(VariableGuid=F1BEA2D24C817C4B1C5BF49474B9B9CA)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_11"
+               DefaultMode=FailIfPreviouslyNotSet
+               Variable=(VarData=(0,0,0,0,0,0,0,0,0,0,0,0),Name="Engine.Emitter.SimulationPosition",TypeDefHandle=(RegisteredTypeIndex=107))
+               Metadata=(VariableGuid=04F745BE4E269932B92D1F8C2DD935E4)
+               DefaultValueVariant=(Bytes=(0,0,0,0,0,0,0,0,0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_17"
+               Variable=(VarData=(0,0,0,0,0,0,0,0,0,0,0,0),Name="Transient.PhysicsForce",TypeDefHandle=(RegisteredTypeIndex=104))
+               Metadata=(VariableGuid=0B89542447CDF85C353F7E840F30BA3D)
+               DefaultValueVariant=(Bytes=(0,0,0,0,0,0,0,0,0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_2"
+               Variable=(VarData=(0,0,0,0,0,0,0,0,0,0,0,0),Name="Module.PulseCenter",TypeDefHandle=(RegisteredTypeIndex=104))
+               Metadata=(VariableGuid=6F217D5545FC17F60C7C04B005DB6FA5)
+               DefaultValueVariant=(Bytes=(0,0,0,0,0,0,0,0,0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_3"
+               Variable=(VarData=(0,0,0,0),Name="Module.PulseRadius",TypeDefHandle=(RegisteredTypeIndex=99))
+               Metadata=(VariableGuid=468DBE574FB944C8A7A7619B3433458D)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_4"
+               Variable=(VarData=(0,0,0,0),Name="Module.PulseStrength",TypeDefHandle=(RegisteredTypeIndex=99))
+               Metadata=(VariableGuid=C26A22EB4C53E23146D328A35A2A595F)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_5"
+               Variable=(VarData=(0,0,0,0),Name="Module.PulsePeriod",TypeDefHandle=(RegisteredTypeIndex=99))
+               Metadata=(VariableGuid=3206506C4F4A1EEAC48DEFA56C16D434)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_6"
+               Variable=(VarData=(0,0,0,0),Name="Module.PulseAttractFraction",TypeDefHandle=(RegisteredTypeIndex=99))
+               Metadata=(VariableGuid=D7356389400768F79D81E7B4CA43143A)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_7"
+               Variable=(VarData=(0,0,0,0),Name="Module.PulseFalloffPower",TypeDefHandle=(RegisteredTypeIndex=99))
+               Metadata=(VariableGuid=8AAA61EF416CB78660B020BC7420C3D1)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_8"
+               Variable=(VarData=(0,0,0,0),Name="Module.PulsePhaseOffset",TypeDefHandle=(RegisteredTypeIndex=99))
+               Metadata=(VariableGuid=87A875194CFF13B8F3505FB97382EEDE)
+               DefaultValueVariant=(Bytes=(0,0,0,0),CurrentMode=Bytes)
+            End Object
+            Begin Object Name="NiagaraScriptVariable_9"
+               DefaultMode=Binding
+               DefaultBinding=(Name="Engine.Emitter.SimulationPosition")
+               Variable=(VarData=(0,0,0,0,0,0,0,0,0,0,0,0),Name="Particles.Position",TypeDefHandle=(RegisteredTypeIndex=107))
+               Metadata=(Description=NSLOCTEXT("", "F69505AD458C77B84AAFEE8956C964E2", "The position of the particle. This is its own type for LWC support."),VariableGuid=FFB6DEA2420ADD65594830ACD999C7C0)
+               DefaultValueVariant=(Bytes=(0,0,0,0,0,0,0,0,0,0,0,0),CurrentMode=Bytes)
+               bSubscribedToParameterDefinitions=True
+            End Object
+            LastBuiltTraversalDataChangeId=208C56C3409B346CC1920F89073474CF
+            LastBuiltScriptVersionId=87C7FB060084C92C80E1A4AB309BA6EA
+            CachedUsageInfo(0)=(BaseId=0512EE6C44B94CCD1C9C05B924735C8E,UsageType=Module,CompileHash=(DataHash=(96,1,242,226,242,231,186,249,11,6,116,22,171,232,184,93,56,181,66,190)),CompileHashFromGraph=(DataHash=(138,189,222,216,181,121,231,16,231,135,41,56,59,195,52,23,233,101,126,122)),ReferenceHashFromGraph=(DataHash=(218,57,163,238,94,107,75,13,50,85,191,239,149,96,24,144,175,216,7,9)),Traversal=("/Script/NiagaraEditor.NiagaraNodeInput'NiagaraNodeInput_169'","/Script/NiagaraEditor.NiagaraNodeParameterMapGet'NiagaraNodeParameterMapGet_6'","/Script/NiagaraEditor.NiagaraNodeCustomHlsl'NiagaraNodeCustomHlsl_0'","/Script/NiagaraEditor.NiagaraNodeParameterMapSet'NiagaraNodeParameterMapSet_6'","/Script/NiagaraEditor.NiagaraNodeOutput'NiagaraNodeOutput_0'"))
+            ParameterHierarchyRoot="ParameterHierarchyRoot"
+            bHasValidLastBuiltScriptVersionId=True
+            GraphGuid=C17850CF4D8633BB1AFAE59BDE1AC8D5
+         End Object
+         NodeGraph="/Script/NiagaraEditor.NiagaraGraph'NiagaraGraph_0'"
+      End Object
+      Usage=Module
+      ExposedVersion=0A01F6D1412565A452E9528F75EA77C3
+      RapidIterationParameters=()
+   End Object
+   Begin Object Name="SystemSpawnScript"
+      Begin Object Name="SystemScriptSource"
+         Begin Object Name="SystemScriptGraph"
+            Begin Object Name="NiagaraNodeEmitter_0"
+               OwnerSystem="/Script/Niagara.NiagaraSystem'NS_Fountain'"
+               EmitterHandleId=F59183BE406ACE6FE010E0AACFA417B7
+               DisplayName=INVTEXT("Fountain")
+               ScriptType=EmitterSpawnScript
+            End Object
+            Begin Object Name="NiagaraNodeEmitter_1"
+               OwnerSystem="/Script/Niagara.NiagaraSystem'NS_Fountain'"
+               EmitterHandleId=F59183BE406ACE6FE010E0AACFA417B7
+               DisplayName=INVTEXT("Fountain")
+               ScriptType=EmitterUpdateScript
+            End Object
+            Begin Object Name="NiagaraNodeFunctionCall_0"
+               FunctionScript="/Script/Niagara.NiagaraScript'/Niagara/Modules/System/SystemState.SystemState'"
+               FunctionDisplayName="SystemState"
+            End Object
+            Begin Object Name="NiagaraNodeInput_0"
+               Input=(Name="InputMap",TypeDefHandle=(RegisteredTypeIndex=95))
+            End Object
+            Begin Object Name="NiagaraNodeInput_1"
+               Input=(VarData=(0),Name="InputMap",TypeDefHandle=(RegisteredTypeIndex=95))
+            End Object
+            Begin Object Name="NiagaraNodeOutput_0"
+               Outputs(0)=(Name="Out",TypeDefHandle=(RegisteredTypeIndex=95))
+               ScriptType=SystemSpawnScript
+            End Object
+            Begin Object Name="NiagaraNodeOutput_1"
+               Outputs(0)=(Name="Out",TypeDefHandle=(RegisteredTypeIndex=95))
+               ScriptType=SystemUpdateScript
+            End Object
+            LastBuiltTraversalDataChangeId=8E853C6646F62212407345991054F899
+            LastBuiltScriptVersionId=87C7FB060084C92C80E1A4AB309BA6EA
+            CachedUsageInfo(0)=(BaseId=1A568A07484BAAC1D24D36B9475ABB07,UsageType=SystemSpawnScript,CompileHash=(DataHash=(65,27,24,184,212,7,89,136,27,79,107,123,208,18,205,198,5,13,218,120)),CompileHashFromGraph=(DataHash=(139,60,131,131,226,167,126,172,70,116,101,139,134,117,95,56,0,103,122,210)),ReferenceHashFromGraph=(DataHash=(218,57,163,238,94,107,75,13,50,85,191,239,149,96,24,144,175,216,7,9)),Traversal=("/Script/NiagaraEditor.NiagaraNodeInput'NiagaraNodeInput_0'","/Script/NiagaraEditor.NiagaraNodeEmitter'NiagaraNodeEmitter_0'","/Script/NiagaraEditor.NiagaraNodeOutput'NiagaraNodeOutput_0'"))
+            CachedUsageInfo(1)=(BaseId=C2C740EE4484121C72193BB883140E08,UsageType=SystemUpdateScript,CompileHash=(DataHash=(124,198,40,59,65,201,155,184,101,45,245,80,68,191,203,184,122,27,53,56)),CompileHashFromGraph=(DataHash=(214,233,217,4,52,121,171,19,184,45,30,12,16,203,174,238,218,112,0,65)),ReferenceHashFromGraph=(DataHash=(36,39,0,7,0,121,94,29,238,62,224,187,204,227,166,230,173,33,44,82)),Traversal=("/Script/NiagaraEditor.NiagaraNodeInput'NiagaraNodeInput_1'","/Script/NiagaraEditor.NiagaraNodeFunctionCall'NiagaraNodeFunctionCall_0'","/Script/NiagaraEditor.NiagaraNodeEmitter'NiagaraNodeEmitter_1'","/Script/NiagaraEditor.NiagaraNodeOutput'NiagaraNodeOutput_1'"))
+            ParameterHierarchyRoot="ParameterHierarchyRoot"
+            bHasValidLastBuiltScriptVersionId=True
+            GraphGuid=DFF410E54D69F8FDFD6E99A14353A2BC
+         End Object
+         NodeGraph="/Script/NiagaraEditor.NiagaraGraph'SystemScriptGraph'"
+      End Object
+      Usage=SystemSpawnScript
+      ExposedVersion=FF4670853B6636C155F34D2D151C3D9E
+      RapidIterationParameters=()
+   End Object
+   Begin Object Name="NiagaraEditorParametersAdapter_0"
+   End Object
+   Begin Object Name="SystemUpdateScript"
+      Usage=SystemUpdateScript
+      ExposedVersion=A334E0E2AF43CC880BF1DF6B4ABDA1FE
+   End Object
+   ScratchPadScripts(0)="/Script/Niagara.NiagaraScript'SP_ActorPulseForce'"
+   EmitterHandles(0)=(Name="Fountain",Id=F59183BE406ACE6FE010E0AACFA417B7,IdName="F59183BE406ACE6FE010E0AACFA417B7",VersionedInstance=(Emitter="/Script/Niagara.NiagaraEmitter'Fountain'",Version=85000F11F84DDD3660BC14A82461D7F2))
+   SystemSpawnScript="/Script/Niagara.NiagaraScript'SystemSpawnScript'"
+   SystemUpdateScript="/Script/Niagara.NiagaraScript'SystemUpdateScript'"
+   EditorData="/Script/NiagaraEditor.NiagaraSystemEditorData'NiagaraSystemEditorData_0'"
+   EditorParameters="/Script/NiagaraEditor.NiagaraEditorParametersAdapter'NiagaraEditorParametersAdapter_0'"
+   MaxEmitterImportance=Normal
+End Object

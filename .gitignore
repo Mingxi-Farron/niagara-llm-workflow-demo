@@ -1,0 +1,17 @@
+# Unreal generated files
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/
+
+# Local agent/runtime state
+.claude/
+.codex/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
